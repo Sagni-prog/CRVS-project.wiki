@@ -1,2 +1,2 @@
 Welcome to the CRVS-project wiki!
-Hello every one I like to say some thing about this project. This a project to solve Big promble in Ethiopia on Data Saving like kebele and office 
+Hello, everyone, I like to say something about this project. This is a project to solve big problem in Ethiopia on Data Saving like kebele and office 
